@@ -1,0 +1,119 @@
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  /* Pink pastel gradient with cute background */
+  background: linear-gradient(135deg, #ffb6f9, #ffc1e3, #ffe4f2);
+  background-attachment: fixed;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Cute floating hearts/stars effect */
+body::before {
+  content: "★ ❤ ✿ ♡";
+  position: absolute;
+  font-size: 40px;
+  color: rgba(255, 105, 180, 0.3);
+  animation: float 10s infinite linear;
+  left: 10%;
+  top: 20%;
+}
+
+body::after {
+  content: "❤ ✿ ♡ ★";
+  position: absolute;
+  font-size: 30px;
+  color: rgba(255, 182, 193, 0.4);
+  animation: float 12s infinite linear reverse;
+  right: 15%;
+  bottom: 25%;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(15deg); }
+  100% { transform: translateY(0) rotate(-15deg); }
+}
+
+/* Styling for the registration form container */
+.regform {
+  width: 100%;
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ff90c2;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+  padding: 30px;
+  box-sizing: border-box;
+  border: 3px dashed #ff69b4;
+}
+
+/* Title styling */
+h1 {
+  text-align: center;
+  color: #ff3f89;
+  font-size: 2rem;  
+  margin-bottom: 20px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+/* Label and input styling */
+label {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 2px solid #ffb6f9;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  background: #fff0f8;
+}
+
+/* Focus effect */
+input[type="text"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #ff69b4;
+  box-shadow: 0 0 8px #ff9fd6;
+}
+
+/* Submit button styling */
+input[type="submit"] {
+  background-color: #ff5ea2;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+  background-color: #ff3f89;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 600px) {
+  .regform {
+    width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
